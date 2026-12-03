@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29T17:51:34.776Z",
+  "updatedAt": "2026-12-03T15:08:05.333Z",
   "items": [
     {
       "id": "m-agent-otter-pack",
@@ -26,6 +26,39 @@
       "manifest": "uploads/otter-pack-v2/manifest.json",
       "source": "https://raw.githubusercontent.com/ducnhung70/M-Agent/main/uploads/otter-pack-v2/m-agent-otter-pack-v2.zip",
       "publishPath": "releases/otter-pack-v2/m-agent-otter-pack-v2.zip"
+    },
+    {
+      "id": "m-agent-release-mirror",
+      "kind": "release-mirror",
+      "version": "0.6.77",
+      "dir": "uploads/release-v0.6.77",
+      "note": "Copy each file to m-market at publishPath (overwrite).",
+      "files": [
+        {
+          "path": "releases/latest/latest.json",
+          "size": 6360,
+          "sha256": "73c126d458aabc3ae8ebdd9863b7718deddc0bd2c4ec669458cf9eb15195ca80",
+          "publishPath": "releases/latest/latest.json"
+        },
+        {
+          "path": "releases/v0.6.77/latest.json",
+          "size": 6360,
+          "sha256": "73c126d458aabc3ae8ebdd9863b7718deddc0bd2c4ec669458cf9eb15195ca80",
+          "publishPath": "releases/v0.6.77/latest.json"
+        },
+        {
+          "path": "changelog/latest-en.json",
+          "size": 6360,
+          "sha256": "73c126d458aabc3ae8ebdd9863b7718deddc0bd2c4ec669458cf9eb15195ca80",
+          "publishPath": "changelog/latest-en.json"
+        },
+        {
+          "path": "changelog/releases-en.json",
+          "size": 400951,
+          "sha256": "082a08c642b97235de02b141b6794af2afbb3dc72df9d2f18529f65ff581612d",
+          "publishPath": "changelog/releases-en.json"
+        }
+      ]
     },
     {
       "id": "m-agent-release-mirror",
