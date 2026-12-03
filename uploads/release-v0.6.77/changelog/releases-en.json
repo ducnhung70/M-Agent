@@ -12,43 +12,79 @@
           "title": "Tính năng mới",
           "items": [
             {
-              "title": "AI: chọn plugin nào được dùng trong từng cuộc trò chuyện (nút \"Công cụ plugin\" ở ô nhập). Mở kết nối plugin không còn tự cho AI dùng nó.",
+              "title": "Đồng bộ: sao lưu và khôi phục lên Amazon S3 hoặc dịch vụ tương thích S3 (MinIO, Cloudflare R2, Alibaba Cloud OSS), có tự động tải lên theo chu kỳ.",
               "desc": ""
             },
             {
-              "title": "AI: ghim cuộc trò chuyện; lịch sử chia nhóm \"Đã ghim\" và \"Gần đây\".",
+              "title": "Oracle: xuất và nhập file `.dmp` bằng Data Pump ngay từ menu chuột phải của schema, kèm quản lý DIRECTORY trên máy chủ.",
               "desc": ""
             },
             {
-              "title": "Lưu bộ lọc và sắp xếp mặc định cho từng bảng, tự áp dụng khi mở lại bảng.",
+              "title": "Thêm kết nối CnosDB.",
               "desc": ""
             },
             {
-              "title": "Hình mờ (watermark) trên kết nối: tự động cho database production, tùy chỉnh chữ và cỡ chữ, hoặc tắt.",
+              "title": "Trình soạn SQL: so sánh nội dung trình soạn (hoặc phần đang chọn) với clipboard.",
               "desc": ""
             },
             {
-              "title": "Sao chép DDL không kèm giá trị AUTO_INCREMENT.",
+              "title": "Trình soạn SQL: ghim bản xem DDL của bảng khi rê chuột thành khung nổi.",
               "desc": ""
             },
             {
-              "title": "Sao chép dữ liệu dạng REPLACE INTO.",
+              "title": "Trình soạn SQL: gập code từ cuối câu lệnh; có thể tắt gợi ý chọn nhiều cột cùng lúc trong cài đặt.",
               "desc": ""
             },
             {
-              "title": "Bộ lọc lưới có thêm \"Chứa\" và \"Không chứa\" không phân biệt hoa thường.",
+              "title": "Biểu đồ: trục X dạng thời gian, chọn đơn vị timestamp, đường bậc thang, hiện điểm dữ liệu; cài đặt biểu đồ gom vào một hộp thoại.",
               "desc": ""
             },
             {
-              "title": "Xuất kết quả dạng bảng Markdown xoay ngang.",
+              "title": "Kết nối: thời gian chờ ghi, tự ngắt khi không dùng và giữ kết nối (keepalive) đặt chung cho mọi kết nối.",
               "desc": ""
             },
             {
-              "title": "Bấm vào bí danh bảng trong SQL để nhảy tới chỗ khai báo.",
+              "title": "Kết nối: khi kết nối lỗi, hiện rõ đường đi qua các lớp tunnel/proxy.",
               "desc": ""
             },
             {
-              "title": "Oracle: mở thành viên của package sẽ mở thân package và đưa con trỏ tới đúng thành viên đó.",
+              "title": "Tunnel HTTP: hỗ trợ script tunnel của SQLyog cho MySQL.",
+              "desc": ""
+            },
+            {
+              "title": "Lưới kết quả: tạo UUID v4/v7 không có dấu gạch; sao chép giá trị đã chọn thành danh sách `IN (...)`; chọn hoặc đảo hiển thị các cột khớp ô tìm kiếm.",
+              "desc": ""
+            },
+            {
+              "title": "Bộ lọc lưới: điều kiện WHERE gõ tay được tách thành các dòng điều kiện khi mở bộ lọc.",
+              "desc": ""
+            },
+            {
+              "title": "Từ điển dữ liệu: xuất ra Markdown và Excel.",
+              "desc": ""
+            },
+            {
+              "title": "Cây kết nối: chọn hành động khi nhấp đúp vào bảng (mặc định, mở tab dữ liệu mới, hoặc sửa cấu trúc bảng).",
+              "desc": ""
+            },
+            {
+              "title": "MongoDB: tạo collection từ menu chuột phải.",
+              "desc": ""
+            },
+            {
+              "title": "PostgreSQL: chọn bảng mã (encoding) khi tạo database.",
+              "desc": ""
+            },
+            {
+              "title": "Spark/Paimon: tạo, sửa bảng và quản lý phân vùng.",
+              "desc": ""
+            },
+            {
+              "title": "GoldenDB: xem, tạo và bảo trì phân vùng bảng.",
+              "desc": ""
+            },
+            {
+              "title": "Danh sách đối tượng: di chuyển bằng phím mũi tên.",
               "desc": ""
             }
           ]
@@ -58,15 +94,27 @@
           "title": "Cải tiến",
           "items": [
             {
-              "title": "MQTT: danh sách topic đã lưu không bị mất khi lưu lại kết nối.",
+              "title": "InfluxDB: tab truy vấn mới mở từ bảng không còn tự thêm điều kiện \"5 phút gần nhất\"; câu lệnh mặc định là `SELECT * FROM <bảng>` để không ẩn dữ liệu cũ hơn.",
               "desc": ""
             },
             {
-              "title": "ClickHouse: kiểm tra kết nối chạy được qua proxy chặn kiểu GET.",
+              "title": "Oracle: danh sách đối tượng hiện trạng thái hợp lệ/không hợp lệ; chuột phải vào synonym mở đúng đối tượng gốc.",
               "desc": ""
             },
             {
-              "title": "Gợi ý code: khi gõ tiếng Việt có dấu, danh sách gợi ý không bật lên sớm trước khi gõ xong.",
+              "title": "Khởi động: báo rõ khi WebView2 trên máy quá cũ, kèm hướng dẫn cài lại.",
+              "desc": ""
+            },
+            {
+              "title": "MongoDB: lưới kết quả và câu lệnh chạy nhanh hơn với dữ liệu lớn.",
+              "desc": ""
+            },
+            {
+              "title": "Tìm kiếm trong cây kết nối nhanh hơn khi gõ tên có schema.",
+              "desc": ""
+            },
+            {
+              "title": "Tên cột có ký tự ẩn được hiển thị rõ trong trình sửa cấu trúc bảng.",
               "desc": ""
             }
           ]
@@ -76,15 +124,39 @@
           "title": "Sửa lỗi",
           "items": [
             {
-              "title": "MCP: báo đúng lỗi khi không đọc được khóa giải mã dữ liệu, thay vì yêu cầu \"mở M-Agent để nâng cấp dữ liệu\". Bản MCP 0.4.147 đọc được khóa trong Windows Credential Manager.",
+              "title": "MySQL: không mất thông báo lỗi khi phiên bị ngắt; tự chạy lại truy vấn chỉ đọc sau khi kết nối nhàn rỗi bị đóng; dựng lại mã nguồn trigger khi máy chủ không hỗ trợ `SHOW CREATE TRIGGER`; sửa chẩn đoán UPDATE nhiều bảng.",
               "desc": ""
             },
             {
-              "title": "Trình soạn SQL: chữ END đứng riêng mà dòng sau bắt đầu bằng IF không còn làm mất dấu gập code và phần tô sáng cặp BEGIN/END.",
+              "title": "PostgreSQL: hiện NaN và Infinity thay vì NULL; bỏ qua tham số lạ trong URL kết nối.",
               "desc": ""
             },
             {
-              "title": "Oracle: sửa lỗi hết thời gian chờ còn sót lại sau khi một lệnh bị hủy.",
+              "title": "SQL Server: giữ đúng dữ liệu ảnh khi xuất lưới thành câu INSERT.",
+              "desc": ""
+            },
+            {
+              "title": "Chuyển dữ liệu: bỏ qua cột sinh tự động của PostgreSQL; giữ giá trị mặc định kiểu BIT của MySQL.",
+              "desc": ""
+            },
+            {
+              "title": "JDBC: chạy được với driver không hỗ trợ thời gian chờ truy vấn; liệt kê database SQLite đúng.",
+              "desc": ""
+            },
+            {
+              "title": "Kingbase, Dameng, YashanDB, Db2: nhiều sửa lỗi metadata và kết quả.",
+              "desc": ""
+            },
+            {
+              "title": "Nhập XLSX: giải mã đúng ký tự đặc biệt trong ô.",
+              "desc": ""
+            },
+            {
+              "title": "Trình soạn: tìm kiếm khớp đúng chữ đã gõ; vim thoát chế độ chèn khi đang gõ tiếng Việt/IME; bookmark SQL được lưu riêng, không mất khi đóng tab.",
+              "desc": ""
+            },
+            {
+              "title": "Tab: giữ tên tab SQL đã đổi; chuột phải không còn chuyển tab ngoài ý muốn.",
               "desc": ""
             },
             {
@@ -97,6 +169,10 @@
           "type": "other",
           "title": "Cập nhật MCP",
           "items": [
+            {
+              "title": "MCP 0.4.149: thêm công cụ `m_agent_search_schema` tìm từ khóa trong tên bảng, tên cột và chú thích; `m_agent_peek_messages` đọc được hàng đợi RabbitMQ; MongoDB trả về danh sách collection.",
+              "desc": ""
+            },
             {
               "title": "Sau khi cập nhật, chạy lại `install-mcp.ps1` (hoặc cài lại MCP từ phần cài đặt MCP), rồi khởi động lại ứng dụng dùng MCP (Codex, Claude...). Nếu trình cài báo không thay được file, hãy tắt ứng dụng đó trước.",
               "desc": ""
@@ -116,43 +192,55 @@
           "title": "Tính năng mới",
           "items": [
             {
-              "title": "AI: chọn plugin nào được dùng trong từng cuộc trò chuyện (nút \"Công cụ plugin\" ở ô nhập). Mở kết nối plugin không còn tự cho AI dùng nó.",
+              "title": "MCP: thêm công cụ `m_agent_query` chỉ chạy một câu SQL đọc dữ liệu (SELECT, SHOW, DESCRIBE, EXPLAIN, WITH). Câu lệnh ghi, DDL hoặc nhiều câu sẽ bị từ chối.",
               "desc": ""
             },
             {
-              "title": "AI: ghim cuộc trò chuyện; lịch sử chia nhóm \"Đã ghim\" và \"Gần đây\".",
+              "title": "Lưới kết quả: ghim khung chi tiết ô ở bên phải lưới.",
               "desc": ""
             },
             {
-              "title": "Lưu bộ lọc và sắp xếp mặc định cho từng bảng, tự áp dụng khi mở lại bảng.",
+              "title": "Lưới kết quả: chia bộ lọc thành nhiều nhóm, bật hoặc tắt cả nhóm một lần.",
               "desc": ""
             },
             {
-              "title": "Hình mờ (watermark) trên kết nối: tự động cho database production, tùy chỉnh chữ và cỡ chữ, hoặc tắt.",
+              "title": "Lưới kết quả: xem trước thứ tự cột khi kéo tiêu đề rồi mới lưu.",
               "desc": ""
             },
             {
-              "title": "Sao chép DDL không kèm giá trị AUTO_INCREMENT.",
+              "title": "MySQL và MariaDB: đổi tên database.",
               "desc": ""
             },
             {
-              "title": "Sao chép dữ liệu dạng REPLACE INTO.",
+              "title": "SQL Server: script khởi tạo kết nối (ví dụ `SET ARITHABORT ON;`) chạy mỗi lần mở kết nối.",
               "desc": ""
             },
             {
-              "title": "Bộ lọc lưới có thêm \"Chứa\" và \"Không chứa\" không phân biệt hoa thường.",
+              "title": "Trình sửa cấu trúc bảng: ẩn các trường chung theo danh sách tên.",
               "desc": ""
             },
             {
-              "title": "Xuất kết quả dạng bảng Markdown xoay ngang.",
+              "title": "Tab: ẩn tham số thủ tục trong tiêu đề tab, và tắt thao tác nhấp đúp vào tab.",
               "desc": ""
             },
             {
-              "title": "Bấm vào bí danh bảng trong SQL để nhảy tới chỗ khai báo.",
+              "title": "Gợi ý code: đặt bí danh bảng ưu tiên khi tự thêm bí danh.",
               "desc": ""
             },
             {
-              "title": "Oracle: mở thành viên của package sẽ mở thân package và đưa con trỏ tới đúng thành viên đó.",
+              "title": "Oracle: chạy thủ tục ngay từ danh sách thành viên package; xem kết quả REF CURSOR trong trình gỡ lỗi PL/SQL.",
+              "desc": ""
+            },
+            {
+              "title": "Firebird: sửa định nghĩa view.",
+              "desc": ""
+            },
+            {
+              "title": "Kafka: xóa consumer group.",
+              "desc": ""
+            },
+            {
+              "title": "PostgreSQL: tự nhận Greenplum 6/7 để hiển thị DDL và phân vùng đúng.",
               "desc": ""
             }
           ]
@@ -162,15 +250,23 @@
           "title": "Cải tiến",
           "items": [
             {
-              "title": "MQTT: danh sách topic đã lưu không bị mất khi lưu lại kết nối.",
+              "title": "TDengine: bảng con chỉ tải khi mở super table; super table không có điều kiện lọc sẽ không bị quét tự động.",
               "desc": ""
             },
             {
-              "title": "ClickHouse: kiểm tra kết nối chạy được qua proxy chặn kiểu GET.",
+              "title": "Hộp nhập tham số SQL không đóng khi bấm ra ngoài.",
               "desc": ""
             },
             {
-              "title": "Gợi ý code: khi gõ tiếng Việt có dấu, danh sách gợi ý không bật lên sớm trước khi gõ xong.",
+              "title": "Khung xem DDL khi rê chuột đổi theo cỡ chữ của trình soạn.",
+              "desc": ""
+            },
+            {
+              "title": "Khởi động dùng ít bộ nhớ hơn: giao diện plugin chỉ nạp khi mở.",
+              "desc": ""
+            },
+            {
+              "title": "MongoDB: câu lệnh có nhiều biểu thức regex chạy nhanh hơn.",
               "desc": ""
             }
           ]
@@ -180,15 +276,31 @@
           "title": "Sửa lỗi",
           "items": [
             {
-              "title": "MCP: báo đúng lỗi khi không đọc được khóa giải mã dữ liệu, thay vì yêu cầu \"mở M-Agent để nâng cấp dữ liệu\". Bản MCP 0.4.147 đọc được khóa trong Windows Credential Manager.",
+              "title": "GaussDB: kết nối được bằng mật khẩu SM3; liệt kê được đối tượng trên database chế độ tương thích B.",
               "desc": ""
             },
             {
-              "title": "Trình soạn SQL: chữ END đứng riêng mà dòng sau bắt đầu bằng IF không còn làm mất dấu gập code và phần tô sáng cặp BEGIN/END.",
+              "title": "MySQL: không ghi đè múi giờ của phiên khi chuỗi kết nối đã đặt; sửa điều kiện lọc dòng với collation NO PAD.",
               "desc": ""
             },
             {
-              "title": "Oracle: sửa lỗi hết thời gian chờ còn sót lại sau khi một lệnh bị hủy.",
+              "title": "Oracle: lệnh EXEC/EXECUTE chạy đúng; schema chữ thường không còn mất thông tin khi rê chuột hay báo lỗi sai.",
+              "desc": ""
+            },
+            {
+              "title": "Gợi ý cột: lần lấy cột trả về rỗng không bị nhớ lại, lần gõ sau sẽ thử lại.",
+              "desc": ""
+            },
+            {
+              "title": "Doris: chuyển dữ liệu theo trang không bị trùng hay sót dòng.",
+              "desc": ""
+            },
+            {
+              "title": "Xuất database: không còn lỗi giữa chừng khi xuất lâu.",
+              "desc": ""
+            },
+            {
+              "title": "SAP HANA: thêm cột khi tạo bảng mới và đặt khóa chính cho bảng có sẵn.",
               "desc": ""
             },
             {

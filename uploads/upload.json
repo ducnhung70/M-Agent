@@ -54,8 +54,8 @@
         },
         {
           "path": "changelog/releases-en.json",
-          "size": 400951,
-          "sha256": "082a08c642b97235de02b141b6794af2afbb3dc72df9d2f18529f65ff581612d",
+          "size": 406130,
+          "sha256": "4d0b3a7886a4c6cebcb97a349df6a12955c6ee87a1ccce0b7db8a27481796330",
           "publishPath": "changelog/releases-en.json"
         }
       ]
