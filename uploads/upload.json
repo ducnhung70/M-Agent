@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T20:12:09.208Z",
+  "updatedAt": "2026-12-15T19:02:56.277Z",
   "items": [
+    {
+      "id": "m-agent-release-mirror",
+      "kind": "release-mirror",
+      "version": "0.6.81",
+      "dir": "uploads/release-v0.6.81",
+      "note": "Copy each file to m-market at publishPath (overwrite).",
+      "files": [
+        {
+          "path": "releases/latest/latest.json",
+          "size": 5431,
+          "sha256": "85a1b1ec1156a5de740dfb7a3463728d4f80ab13dc570eb1cf476b30c7dc40ae",
+          "publishPath": "releases/latest/latest.json"
+        },
+        {
+          "path": "releases/v0.6.81/latest.json",
+          "size": 5431,
+          "sha256": "85a1b1ec1156a5de740dfb7a3463728d4f80ab13dc570eb1cf476b30c7dc40ae",
+          "publishPath": "releases/v0.6.81/latest.json"
+        },
+        {
+          "path": "changelog/latest-en.json",
+          "size": 5431,
+          "sha256": "85a1b1ec1156a5de740dfb7a3463728d4f80ab13dc570eb1cf476b30c7dc40ae",
+          "publishPath": "changelog/latest-en.json"
+        },
+        {
+          "path": "changelog/releases-en.json",
+          "size": 457244,
+          "sha256": "93d65201cb7c23ed3a47da62226fca3227d1c7bcffdef44aeba7b7b7d1eeaefe",
+          "publishPath": "changelog/releases-en.json"
+        }
+      ]
+    },
     {
       "id": "m-agent-release-mirror",
       "kind": "release-mirror",
